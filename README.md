@@ -8,14 +8,14 @@ Desarrollado con **Godot Engine 4.7.1 (.NET 10 / C#)** a escala micro-voxel **1:
 
 ---
 
-## Descargas oficiales (Build `v78`)
+## Descargas oficiales (Build `v81`)
 
-Descarga la última versión desde **[Releases → v78](https://github.com/janredlop/DustAndVoxels/releases/tag/v78)**:
+Descarga la última versión desde **[Releases → v81](https://github.com/janredlop/DustAndVoxels/releases/tag/v81)**:
 
 | Plataforma | Archivo | Tamaño | SHA-256 |
 |---|---|---:|---|
-| **Windows (64 bits)** | `DustAndVoxels-Windows-x64.zip` | 205,14 MB | `87746ac9ab24de17c8cbd268e01208693da32dd3e4f001a3ba92be7e8d20d258` |
-| **Android (ARM64)** | `DustAndVoxels-Android-arm64.apk` | 178,53 MB | `98cf10ff9ddb76ecb2c55e7c51e04f92d1fcc31cc24c43e13d598b5782c48a9f` |
+| **Windows (64 bits)** | `DustAndVoxels-Windows-x64.zip` | 216,69 MB | `15f48d0ab8258e51a361786984f26858575bf683b3bce274d9ae94c69bc5aa76` |
+| **Android (ARM64)** | `DustAndVoxels-Android-arm64.apk` | 192,11 MB | `10951ffb9c6af4f1c59246a1e5a87cdaeb527709d702a37efdb0625cfc531622` |
 | **Sumas de verificación** | `SHA256SUMS.txt` | — | Verificación de integridad oficial |
 
 ### Cómo instalar y jugar
@@ -41,7 +41,7 @@ Descarga la última versión desde **[Releases → v78](https://github.com/janre
   - **Conexión por Internet (`DV2-`) sin abrir puertos en el router**, con enrutamiento autenticado y tráfico de partida **cifrado extremo a extremo (`AES-256-GCM`)**.
 - **Herramientas y armamento:** pico de precisión, maza de demolición, ametralladora pesada, cargas de nitroglicerina con detonador remoto, pincel de construcción (`1³`, `2³`, `4³`, `6³`), cuerda de tensión, soplete, extintor, revólver .38 Magnum, escopeta, lanzagranadas (explosivo/humo) y vendas.
 - **Editor de mapas integrado:** esculpe terreno, pinta materiales, añade carreteras, tráfico, trenes, peatones, animales, edificios con interiores interactivos y comparte mapas personalizados por red.
-- **8 escenarios integrados:** *El Gran Puerto Marítimo*, *Museo de Bellas Artes*, *La Gran Mansión Monumental*, *Central térmica de Valdebruma*, *Distrito Akari*, *Apolo 15 · Hadley*, *Galería voxel de pruebas* y *Villa del Ocho*, además de mapas geográficos como *La Pola Siero*.
+- **8 escenarios integrados:** *El Gran Puerto Marítimo*, *Museo de Bellas Artes*, *La Gran Mansión Monumental*, *Central térmica de Valdebruma*, *Distrito Akari*, *Apolo 15 · Hadley*, *Galería voxel de pruebas* y *Villa del Ocho*, además del mapa geográfico actualizado de *La Pola Siero* (revisión `6F498958`).
 
 ---
 
@@ -72,7 +72,7 @@ Descarga la última versión desde **[Releases → v78](https://github.com/janre
 | Materiales / Tamaño pincel / Cámara / Consola | `B` / `Q` / `F5` / `T` o `Enter` |
 | Clasificación Paintball / Menú de pausa | `Tab` / `Escape` |
 
-*(En Android y con mando USB/Bluetooth, los controles se muestran automáticamente en pantalla.)*
+*(En Android sin mando físico conectado se muestra automáticamente un HUD táctil semitransparente estilo shooter móvil con joystick flotante, cámara, disparo con autoapuntado y controles completos de vehículos/trenes; al conectar un mando USB o Bluetooth se oculta automáticamente.)*
 
 ---
 
