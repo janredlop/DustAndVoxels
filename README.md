@@ -8,15 +8,15 @@ Desarrollado con **Godot Engine 4.7.1 (.NET 10 / C#)** a escala micro-voxel **1:
 
 ---
 
-## Descargas oficiales (Build `v81`)
+## Descargas oficiales (Build `v81.1`)
 
-Descarga la última versión desde **[Releases → v81](https://github.com/janredlop/DustAndVoxels/releases/tag/v81)**:
+La [versión v81.1](https://github.com/janredlop/DustAndVoxels/releases/tag/v81.1) incluye La Pola de Siero, lote 518 (revisión `85461646`).
 
 | Plataforma | Archivo | Tamaño | SHA-256 |
 |---|---|---:|---|
-| **Windows (64 bits)** | `DustAndVoxels-Windows-x64.zip` | 216,69 MB | `15f48d0ab8258e51a361786984f26858575bf683b3bce274d9ae94c69bc5aa76` |
-| **Android (ARM64)** | `DustAndVoxels-Android-arm64.apk` | 192,11 MB | `10951ffb9c6af4f1c59246a1e5a87cdaeb527709d702a37efdb0625cfc531622` |
-| **Sumas de verificación** | `SHA256SUMS.txt` | — | Verificación de integridad oficial |
+| **Windows (64 bits)** | [`DustAndVoxels-Windows-x64.zip`](https://github.com/janredlop/DustAndVoxels/releases/download/v81.1/DustAndVoxels-Windows-x64.zip) | 260,78 MiB | `cfef8ea810198743cb23911c845a74dce5035d4bccdc7e1603ee63a87041bbd8` |
+| **Android (ARM64)** | [`DustAndVoxels-Android-arm64.apk`](https://github.com/janredlop/DustAndVoxels/releases/download/v81.1/DustAndVoxels-Android-arm64.apk) | 204,16 MiB | `b26a678c39ef431eae85b97bbbaeda5c2f804836be13fb1ef596a8839fad6a86` |
+| **Sumas de verificación** | [`SHA256SUMS.txt`](https://github.com/janredlop/DustAndVoxels/releases/download/v81.1/SHA256SUMS.txt) | — | Verificación de integridad |
 
 ### Cómo instalar y jugar
 - **Windows:** descomprime **todo** el contenido de `DustAndVoxels-Windows-x64.zip` en una carpeta (manteniendo `DustAndVoxels.exe` junto a `data_DustAndVoxels_windows_x86_64`) y ejecuta `DustAndVoxels.exe`.
@@ -41,7 +41,7 @@ Descarga la última versión desde **[Releases → v81](https://github.com/janre
   - **Conexión por Internet (`DV2-`) sin abrir puertos en el router**, con enrutamiento autenticado y tráfico de partida **cifrado extremo a extremo (`AES-256-GCM`)**.
 - **Herramientas y armamento:** pico de precisión, maza de demolición, ametralladora pesada, cargas de nitroglicerina con detonador remoto, pincel de construcción (`1³`, `2³`, `4³`, `6³`), cuerda de tensión, soplete, extintor, revólver .38 Magnum, escopeta, lanzagranadas (explosivo/humo) y vendas.
 - **Editor de mapas integrado:** esculpe terreno, pinta materiales, añade carreteras, tráfico, trenes, peatones, animales, edificios con interiores interactivos y comparte mapas personalizados por red.
-- **8 escenarios integrados:** *El Gran Puerto Marítimo*, *Museo de Bellas Artes*, *La Gran Mansión Monumental*, *Central térmica de Valdebruma*, *Distrito Akari*, *Apolo 15 · Hadley*, *Galería voxel de pruebas* y *Villa del Ocho*, además del mapa geográfico actualizado de *La Pola Siero* (revisión `6F498958`).
+- **8 escenarios integrados:** *El Gran Puerto Marítimo*, *Museo de Bellas Artes*, *La Gran Mansión Monumental*, *Central térmica de Valdebruma*, *Distrito Akari*, *Apolo 15 · Hadley*, *Galería voxel de pruebas* y *Villa del Ocho*, además del mapa geográfico actualizado de *La Pola Siero* (revisión `85461646`).
 
 ---
 
